@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+ultralytics
+torch
+mysql-connector-python
+opencv-python
+pillow
+python-multipart
