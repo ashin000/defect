@@ -1,0 +1,23 @@
+body {
+  background: #f6f8fb;
+}
+
+.preview-image {
+  max-height: 360px;
+  width: 100%;
+  object-fit: contain;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+}
+
+.empty-state {
+  border: 2px dashed #ced4da;
+  border-radius: 0.5rem;
+  padding: 2rem;
+  color: #6c757d;
+  text-align: center;
+}
+
+#detectionList li {
+  font-size: 0.9rem;
+}
